@@ -32,7 +32,7 @@ work in this repo.
 - Remaining audit findings are braces→chokidar, dev-server-only and
   unfixable on eleventy 3; hidden from install output only (DEC-S7)
 - eleventy-folio retired 2026-10-04 (template consolidation, recorded
-  in tepiton/TEMPLATES/docs); family is five siblings + product +
+  in mimeo-templates/docs); family is five siblings + product +
   service now
 
 # Next Session

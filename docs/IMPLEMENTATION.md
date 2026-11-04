@@ -39,5 +39,5 @@ See: chronicles/phase-1-maintenance.md
 
 ## Current State
 
-Builds clean. Published to tepiton/eleventy-service; living in
+Builds clean. Published to mimeo-templates/eleventy-service; living in
 TEMPLATES/. Nothing deferred.

@@ -6,22 +6,22 @@ file.
 
 Part of a family of interoperable mimeo templates:
 
-- [eleventy-product](https://github.com/tepiton/eleventy-product) — landing pages for products
-- [eleventy-prose-blog](https://github.com/tepiton/eleventy-prose-blog) — personal prose blogs
-- [eleventy-tech-blog](https://github.com/tepiton/eleventy-tech-blog) — developer blogs
-- [eleventy-chapbook](https://github.com/tepiton/eleventy-chapbook) — chaptered literary sites
-- [eleventy-pamphlet](https://github.com/tepiton/eleventy-pamphlet) — short literary works
+- [eleventy-product](https://github.com/mimeo-templates/eleventy-product) — landing pages for products
+- [eleventy-prose-blog](https://github.com/mimeo-templates/eleventy-prose-blog) — personal prose blogs
+- [eleventy-tech-blog](https://github.com/mimeo-templates/eleventy-tech-blog) — developer blogs
+- [eleventy-chapbook](https://github.com/mimeo-templates/eleventy-chapbook) — chaptered literary sites
+- [eleventy-pamphlet](https://github.com/mimeo-templates/eleventy-pamphlet) — short literary works
 
 Sites are provisioned with [mimeo](https://github.com/pborenstein/mimeo):
 
 ```bash
-mimeo create yourdomain.com --template tepiton/eleventy-service
+mimeo create yourdomain.com --template mimeo-templates/eleventy-service
 ```
 
 ## Quick start
 
 ```bash
-git clone https://github.com/tepiton/eleventy-service your-site
+git clone https://github.com/mimeo-templates/eleventy-service your-site
 cd your-site
 npm install
 npm run start

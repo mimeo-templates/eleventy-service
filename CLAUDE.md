@@ -5,7 +5,7 @@ Development memory for AI-assisted sessions on this template.
 ## Overview
 
 Service business landing page template, Eleventy v3, dev port **8091**.
-Repo will live at tepiton/eleventy-service (GitHub template repo, topics
+Repo will live at mimeo-templates/eleventy-service (GitHub template repo, topics
 `eleventy, mimeo, mimeo-template, template`). Built and maintained as
 part of the kincaid project alongside eleventy-product; sibling
 conventions in ~/projects/mimeo-sites/TEMPLATES/CLAUDE.md.
