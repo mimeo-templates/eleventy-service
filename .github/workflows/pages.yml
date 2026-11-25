@@ -45,6 +45,9 @@ jobs:
           REPO_NAME="${GITHUB_REPOSITORY#*/}"
           if [[ -n "$CUSTOM_DOMAIN" ]]; then
             echo "PATHPREFIX=/" >> "$GITHUB_ENV"
+          elif [[ "$REPO_NAME" == *.github.io ]]; then
+            # User/org Pages repo: served from / even without a custom domain
+            echo "PATHPREFIX=/" >> "$GITHUB_ENV"
           else
             echo "PATHPREFIX=$REPO_NAME" >> "$GITHUB_ENV"
           fi
